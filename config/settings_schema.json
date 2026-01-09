@@ -1,0 +1,22 @@
+
+[
+  {
+    "name": "theme_info",
+    "theme_name": "MyGharStore Cinematic",
+    "theme_version": "1.0.0",
+    "theme_author": "MyGharStore",
+    "theme_documentation_url": "https://help.shopify.com",
+    "theme_support_url": "https://support.shopify.com"
+  },
+  {
+    "name": "Colors",
+    "settings": [
+      {
+        "type": "color",
+        "id": "color_primary",
+        "label": "Primary Accent",
+        "default": "#E50914"
+      }
+    ]
+  }
+]
